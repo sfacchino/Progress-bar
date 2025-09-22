@@ -1,0 +1,29 @@
+.bar {
+	border: 1px solid black;
+	border-radius: 9999px;
+	width: 100%;
+	height: 20px;
+	overflow: hidden;
+}
+.blue {
+	background-color: blue;
+	color: white;
+	width: 25%;
+	height: 100%;
+	text-align: center;
+	display: inline-block;
+}
+.red {
+	background-color: red;
+	width: 10%;
+	height: 100%;
+	text-align: center;
+	display: inline-block;
+}
+.green {
+	background-color: green;
+	width: 30%;
+	height: 100%;
+	text-align: center;
+	display: inline-block;
+}
